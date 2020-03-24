@@ -6,4 +6,4 @@ Our target platform for this project will be PC on Windows, OSX and Linux distri
 
 For the visual and audio style we will be taking a new and fresh looking arcade spin on the classic boardgame. We won’t be creating too much of a realistic look so that we can cater to all types of audiences, not just those looking for a simulation type feel.
 
-We will keep animations and sounds to a minimum as to try to focus on the gameplay and streamlining the user experience
+We will keep animations and sounds to a minimum as to try to focus on the gameplay and streamlining the user experience.

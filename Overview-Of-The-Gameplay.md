@@ -1,4 +1,5 @@
 **Overview Of The Gameplay**
+
 The back story of battleships is you are an Admiral of a prestigious navy fleet and have locked into battle with an opposing Admiral with a fleet of the same size. As the cannons take time to reload you must strategically fire single shots at your opponent to hit and sink all their ships before they destroy all yours.
 
 Our target platform for this project will be PC on Windows, OSX and Linux distributions using a pre-existing engine such as unity or unreal that we can build upon.

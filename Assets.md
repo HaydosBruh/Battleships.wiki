@@ -16,3 +16,7 @@ the players will always see and a distressed face which will display for a few s
 They'll just be plain black. These will be used display the ships remaining health for your fleet along with the next asset.
 
 - Small dots. These small dots will come in green and red colours and will show the remaining health for your fleets ships. A green dot represents a part of the ship that isn't damaged where as a red dot will show a part of it which has been hit and damaged. Ships will have varying amount of dots to represent this based on their size by the rules eg. a carrier will have 5 dots where as a destroyer will have 3. 
+
+- An explosion sound for when the player gets a direct hit.
+
+- A water splash sound for when the player misses

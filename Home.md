@@ -10,4 +10,4 @@ Welcome to the Battleships wiki!
 
 [Team and Title](https://github.com/HaydosBruh/Battleships/wiki/Team-and-Title-Details)
 
-[https://github.com/HaydosBruh/Battleships/wiki/User-Interface](User Interface)
+[User Interface](https://github.com/HaydosBruh/Battleships/wiki/User-Interface)

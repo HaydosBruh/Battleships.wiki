@@ -14,9 +14,9 @@ Ask for help if that is a problem.
 Decisions Needed
 ================
 
-(D1) Which team member will create Trello board and invite other team members? **Hayden**
+(D1) Which team member will create Trello board and invite other team members? **Jacob**
 
-(D2) Which team member will create Toggl team project and invite other team members (using email addresses)? **Hayden**
+(D2) Which team member will create Toggl team project and invite other team members (using email addresses)? **Josh**
 
 (D3) Which team member is responsible for adding the VB.Net code base to the project github? **Hayden**
 
@@ -26,7 +26,7 @@ Decisions Needed
 
 (D6) Which team members (can be one or two) are responsible for making a complete list of files with detailed descriptions of what each file is for?
 
-(D7) Which team member is responsible for going through the entire code base to identify obvious TODO, BUG or FIXME comments and put them down in a list?
+(D7) Which team member is responsible for going through the entire code base to identify obvious TODO, BUG or FIXME comments and put them down in a list? **Josh**
 
 (D8) Which team member is responsible for going through the entire code base to determine how much existing documentation is available and how useful it is?
 

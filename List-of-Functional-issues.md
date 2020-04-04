@@ -1,0 +1,1 @@
+Below are any functional issues found throughout the code before we edited it:

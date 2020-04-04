@@ -1,0 +1,1 @@
+Any coding standards that should be used for the project are as follows:

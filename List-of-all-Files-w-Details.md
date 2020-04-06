@@ -1,8 +1,6 @@
 Here is a list of all files with a short description and the location them:
 
-....
 **DeploymentController.vb**
-
 Controls the players actions during the deployment phase, this is when players initially put the ships down, change their directions and ending the deployment. Also draws the deployment screen so that the player can view it on the screen.
 
 **DiscoveryController.vb**

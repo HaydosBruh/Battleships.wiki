@@ -1,1 +1,3 @@
 Any comments on the codes old documentation and how much of it will be useful after conversion:
+
+After going through all the code on github I can see that it has been very well documented and all information that we need to fix errors are easily found within the documentation. From this I don’t believe we need to add anymore documentation unless we drastically change sections or create whole new files or functions.

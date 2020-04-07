@@ -1,4 +1,4 @@
-Date/Location: 5-April-2018 at 10:30 in EN310
+Date/Location: 7-April-2020 at 4:30 in Collaborate Ultra
 Information Updates/Reminders
 =============================
 * Last week was about analysing the legacy code.

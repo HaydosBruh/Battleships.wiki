@@ -1,6 +1,7 @@
-## Meeting Agenda/Meeting minutes 
-
 Date/Location: 31-Mar-2020 at 16:30 in Collaborate Ultra
+Attendees: Josh F, Jake S, Hayden F, Reinaldy M
+Start time: 4:30pm
+End time: 6:00pm
 
 Information Updates/Reminders
 =============================

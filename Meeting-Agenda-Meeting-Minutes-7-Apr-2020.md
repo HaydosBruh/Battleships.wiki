@@ -1,5 +1,5 @@
 Date/Location: 7-April-2020 at 4:30 in Collaborate Ultra
-Information Updates/Reminders
+# Information Updates/Reminders
 =============================
 * Last week was about analysing the legacy code.
 * This week is about converting and documenting the code
@@ -12,7 +12,8 @@ week. Also track time on tasks this week with Toggl.
 * Tutor must be added to github, trello and toggl.
 * The Programming Help Desk ATC620 is *still* available to help us
 with programming for this unit.
-**Decisions Needed**
+
+## **Decisions Needed**
 
 ================
 * (R1) What tool(s) is used to do the conversion, based on the
@@ -24,7 +25,8 @@ the C# code? This can be shared by several team members.
 * (D3) Who is responsible for completing the missing documents? This
 can be shared by several team members.
 * (D4) Who is responsible for validating the converted C# code?
-**General Items**
+
+### **General Items**
 
 =============
 * Add tutor account to team tools (github, wiki, toggle). See (D1)

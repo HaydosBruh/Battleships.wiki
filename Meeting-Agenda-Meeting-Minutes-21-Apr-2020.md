@@ -25,9 +25,8 @@ into Trello (today).
 estimated. (Today)
 * The new iteration backlog needs to be pre-selected ready for
 discussion and approval with the product owner. (Today)
-* Once the iteration has s
-
-
+* Once the iteration has  started, hold a daily stand-up. (Can happen
+today or during the week)
 
 
 # **Product review.**

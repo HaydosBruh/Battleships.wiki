@@ -11,6 +11,24 @@ week. Also track time on tasks this week with Toggl.
 * Slack will be used to show the changes in the Trello board
 during the iteration
 
+# **General Items**
+* The Trello board needs to be updated ready for the planned
+iteration. In particular columns for project backlog and iteration
+backlog will be needed.
+* Create and link the team slack so that we can be notified and have
+a nice record of the Trello updates.
+* The project backlog needs to be created and gets the product owner’s
+approval. Use the existing bugs and features we have documented, and
+convert to the required format. The project backlog has to be entered
+into Trello (today).
+* Project backlog tasks need to be prioritised and their time
+estimated. (Today)
+* The new iteration backlog needs to be pre-selected ready for
+discussion and approval with the product owner. (Today)
+* Once the iteration has s
+
+
+
 
 # **Product review.**
 

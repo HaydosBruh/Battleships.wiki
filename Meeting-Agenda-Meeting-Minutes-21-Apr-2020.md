@@ -1,7 +1,7 @@
 Date/Location: 21-April-2020 at 4:30 in Collaborate Ultra
 # **Information Updates/Reminders**
-Last week was about converting and documenting the code.
-This week we will use a DAD process over two weeks to fix bugs and
+* Last week was about converting and documenting the code
+* This week we will use a DAD process over two weeks to fix bugs and
 extend the project. (No bug fixing or extensions yet!)
 * Help from an external consultant can be provided to help get the
 code converted and working if that was not done. (Ask our tutor.)
@@ -10,8 +10,6 @@ week. Also track time on tasks this week with Toggl.
 * Tutor must be added to GitHub and Trello.
 * Slack will be used to show the changes in the Trello board
 during the iteration
-* The Programming Help Desk ATC620 is *still* available to help us with
-programming for this unit.
 
 
 # **Product review.**

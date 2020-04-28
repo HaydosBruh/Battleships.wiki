@@ -1,3 +1,13 @@
+Date/Location:10-April-2019at18:30inEN310InformationUpdates/Reminders=============================*Last weekwas aboutconvertinganddocumentingthecode*This weekwewilluseaDAD processovertwoweekstofixbugsandextendtheproject.(Nobugfixingorextensionsyet!)*Helpfromanexternalconsultantcan beprovidedtohelpgetthecodeconvertedand working if thatwasnotdone.(Ask our tutor.)*Everyoneshouldhaveusedtoggl.comtotracktheirtime lastweek. AlsotracktimeontasksthisweekwithToggl.*TutormustbeaddedtoGitHubandTrello.*SlackwillbeusedtoshowthechangesintheTrello boardduringtheiteration*TheProgrammingHelpDeskATC620is*still*availabletohelpuswithprogrammingforthisunit.* ...DecisionsNeeded================* ...GeneralItems=============*TheTrello boardneedstobeupdatedreadyfortheplannediteration.Inparticularcolumnsforprojectbackloganditerationbacklogwillbeneeded.*Createandlinktheteamslacksothatwecanbenotifiedandhavea nicerecordoftheTrelloupdates.*Theprojectbacklogneedstobecreatedand gets the product owner’s approval.Usetheexistingbugsandfeatureswehavedocumented,andconverttotherequiredformat.Theprojectbacklog has to be enteredintoTrello (today).*Projectbacklogtasksneedtobeprioritisedandtheirtimeestimated. (Today)*Thenewiterationbacklogneedstobepre-selectedreadyfordiscussionandapprovalwiththeproductowner. (Today)*Oncethe iterationhasstarted,holda dailystand-up. (Can happen today or during the week)* ...
+
+
+
+
+
+
+
+
+
 # **Product review.**
 
 **o What has the team accomplished in terms of code conversion, build and run?**
